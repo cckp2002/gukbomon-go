@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+
+
+
+
+
+<result>	
+	<ccbaKdcd>11</ccbaKdcd>
+	<ccbaAsno>0003220000100</ccbaAsno>
+	<ccbaCtcd>37</ccbaCtcd>
+	<ccbaCpno>1113703220100</ccbaCpno>
+	<longitude>0</longitude>
+	<latitude>0</latitude>
+	
+		
+			<item>	
+				<ccmaName><![CDATA[국보]]></ccmaName>
+				<ccbaMnm1><![CDATA[삼국사기(2018-1)]]></ccbaMnm1>
+				<ccbaMnm2><![CDATA[三國史記(2018-1)]]></ccbaMnm2>
+				<gcodeName><![CDATA[기록유산]]></gcodeName>
+				<bcodeName><![CDATA[전적류]]></bcodeName>
+				<mcodeName><![CDATA[목판본]]></mcodeName>
+				<scodeName><![CDATA[]]></scodeName>
+				<ccbaQuan><![CDATA[50권 9책]]></ccbaQuan>
+				<ccbaAsdt><![CDATA[20180222]]></ccbaAsdt>
+				<ccbaCtcdNm><![CDATA[경상북도 ]]></ccbaCtcdNm>
+				<ccsiName><![CDATA[경주시]]></ccsiName>
+				<ccbaLcad>
+					
+			         
+			             <![CDATA[경상북도  경주시]]>
+			         
+				</ccbaLcad>
+				<ccceName><![CDATA[1573년(선조 6)]]></ccceName>
+				<ccbaPoss>
+		                <![CDATA[옥＊＊＊]]>
+		        </ccbaPoss>
+				<ccbaAdmin>
+		               <![CDATA[옥＊＊＊]]>
+				</ccbaAdmin>
+				<ccbaCncl><![CDATA[N]]></ccbaCncl>
+				<ccbaCndt><![CDATA[]]></ccbaCndt>
+				<imageUrl>http://www.khs.go.kr/unisearch/images/national_treasure/2018022313550300.PNG</imageUrl>
+				<content><![CDATA[『삼국사기』는 김부식(金富軾, 1075∼1151)이 1145년(고려 인종 23년)에 삼국시대의 역사를 기전체(紀傳體)로 편찬한 것이다.『삼국유사(三國遺事)』와 함께 삼국시대 연구의 기본사료로 인식되고 있다. 국보 『삼국사기』는 1573년(선조 6) 경주부(慶州府)에서 인출(印出)하여 옥산서원에 보내준 것으로, 고려시대에 처음 새긴 원판(原板)과 조선 태조 때에 개각(改刻)한 것, 중종 때 다시 개각한 것 등 3종의 판(板)이 종류별로 섞여 있는 것이 특징이다.
+  총 9책으로 구성된 완질본(完帙本)이자 인출상태와 보존상태도 양호하다. 또한 1573년 당시 유통경로와 더불어 사용한 종이와 장정(裝幀) 양식 등도 명확하게 확인할 수 있어 조선시대 학술 동향은 물론 목판인쇄 사정을 파악할 수 있게 해준다.]]></content>
+			</item>	
+		
+		
+		
+	
+</result>

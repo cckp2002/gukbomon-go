@@ -1,0 +1,93 @@
+[
+  {
+    "id": "ulsan",
+    "name": "울산 관문",
+    "status": "open",
+    "bbox": [
+      35.35,
+      129.0,
+      35.75,
+      129.5
+    ],
+    "model": "model/gyeongju-ulsan/",
+    "gate": {
+      "requiredIds": [
+        "kr-nt-0285",
+        "kr-nt-0147"
+      ],
+      "minCount": 2,
+      "countRegion": "ulsan"
+    },
+    "badge": {
+      "name": "울산 마패",
+      "image": "assets/badges/ulsan.svg",
+      "horses": 1,
+      "color": "#1F6FB2"
+    },
+    "intro": "반구천의 암각화 2곳을 모두 찾아 모으면 관문이 열려요."
+  },
+  {
+    "id": "gyeongju",
+    "name": "경주 관문",
+    "status": "open",
+    "bbox": [
+      35.6,
+      128.9,
+      36.1,
+      129.6
+    ],
+    "model": "model/gyeongju-ulsan/",
+    "gate": {
+      "requiredIds": [
+        "kr-nt-0020",
+        "kr-nt-0021",
+        "kr-nt-0031",
+        "kr-nt-0112",
+        "kr-nt-0087",
+        "kr-nt-0029"
+      ],
+      "minCount": 10,
+      "countRegion": "gyeongju"
+    },
+    "badge": {
+      "name": "경주 마패",
+      "image": "assets/badges/gyeongju.svg",
+      "horses": 2,
+      "color": "#D2382F"
+    },
+    "intro": "지정 국보 6점을 모두 모으고, 경주 국보를 모두 10점 이상 모으면 관문이 열려요."
+  },
+  {
+    "id": "seoul",
+    "name": "서울 관문",
+    "status": "locked",
+    "badge": {
+      "name": "서울 마패",
+      "image": "assets/badges/locked.svg",
+      "horses": 3,
+      "color": "#999999"
+    }
+  },
+  {
+    "id": "gongju-buyeo",
+    "name": "공주·부여 관문",
+    "status": "locked",
+    "badge": {
+      "name": "공주·부여 마패",
+      "image": "assets/badges/locked.svg",
+      "horses": 4,
+      "color": "#999999"
+    }
+  },
+  {
+    "id": "andong",
+    "name": "안동 관문",
+    "status": "locked",
+    "badge": {
+      "name": "안동 마패",
+      "image": "assets/badges/locked.svg",
+      "horses": 5,
+      "color": "#999999"
+    }
+  }
+]

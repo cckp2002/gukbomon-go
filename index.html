@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAF6EE">
+<meta name="description" content="국보몬 GO — 근처 국보를 찾아가 사진을 찍으면 AI가 확인해 도감에 모아 주는 역사 탐방 앱">
+<title>국보몬 GO</title>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 시연 모드 띠: 시연 모드일 때 항상 보인다 -->
+<div id="demoBand" class="demo-band" hidden>🎭 시연 모드 · 가상 위치와 샘플 그림 (기록은 따로 저장)</div>
+
+<header class="topbar">
+  <h1><span class="logo-seal">寶</span>국보몬 GO</h1>
+  <span id="titleBadge" class="title-badge">견습 탐방가</span>
+  <button id="btnSettings" class="icon-btn" aria-label="설정">⚙</button>
+</header>
+
+<div id="alertBanner" class="alert-banner" hidden></div>
+
+<div id="loading" class="loading"><div class="spinner"></div><p>국보를 불러오는 중…</p></div>
+
+<main>
+  <!-- ① 탐지기 (홈) -->
+  <section id="screen-detector" class="screen active" aria-label="국보 탐지기">
+    <div id="welcomeCard" class="card welcome" hidden>
+      <h2>처음 오셨나요?</h2>
+      <p>국보몬 GO는 경주·울산의 국보를 찾아가 <b>사진을 찍으면 AI가 확인해 도감에 모아 주는</b> 앱이에요.</p>
+      <button id="btnStartDemo" class="btn primary big">🎭 처음 오셨나요? 시연 모드로 둘러보기</button>
+      <button id="btnStartGps" class="btn big">📍 내 위치로 시작하기</button>
+      <p class="small muted">위치는 이 기기 안에서 거리 계산에만 쓰고 어디로도 보내지 않아요. 근처 알림은 앱이 열려 있을 때만 와요.</p>
+    </div>
+
+    <div id="geoNote" class="note" hidden></div>
+
+    <div id="dialWrap" class="dial-wrap stage-out">
+      <div id="compassNote" class="compass-note">위쪽이 북쪽이에요</div>
+    </div>
+
+    <div class="detect-card card">
+      <div id="detSil" class="sil-box"></div>
+      <div class="det-info">
+        <div id="detStage" class="det-stage s-out">탐지 범위 밖</div>
+        <h2 id="detName">???</h2>
+        <div id="detDist" class="det-dist">위치를 기다리는 중…</div>
+        <div id="detBars" class="bars" aria-label="신호 세기"></div>
+        <div id="detHint" class="hint"></div>
+      </div>
+    </div>
+
+    <div class="det-controls">
+      <button id="btnPrev" class="btn round" aria-label="이전 국보">◀</button>
+      <button id="btnShoot" class="btn primary big" disabled>촬영 (가까이 가면 켜져요)</button>
+      <button id="btnNext" class="btn round" aria-label="다음 국보">▶</button>
+    </div>
+    <div class="det-sub">
+      <button id="btnAuto" class="btn small" hidden>가까운 국보 자동으로</button>
+      <button id="btnCompass" class="btn small" hidden>🧭 방향 센서 켜기</button>
+      <button id="btnSeeMap" class="btn small" hidden>🗺 지도에서 보기</button>
+      <button id="btnCalib" class="btn small" hidden>🧭 나침반 보정</button>
+    </div>
+    <p id="compassWarn" class="small center muted" hidden>방향은 휴대폰 나침반으로 재는 <b>“대략 이쪽”</b>이에요 (오차 약 ±10~20°). 정확한 길 안내가 아니니, 가까워지면 지도에서 확인하세요.</p>
+    <p class="small muted center">좌우로 쓸어 넘기면 다음으로 가까운 국보를 찾아요 · 앱이 열려 있을 때만 알림이 와요</p>
+
+    <div id="demoTools" class="card demo-tools" hidden>
+      <h3>🎭 시연 도구</h3>
+      <select id="demoSelect" aria-label="가상 위치 고르기"></select>
+      <div class="demo-row">
+        <button id="btnWalk" class="btn primary">🚶 대상 쪽으로 걷기</button>
+        <label class="chk"><input type="checkbox" id="chkAutoWalk"> 자동 걷기</label>
+      </div>
+      <div class="demo-row">
+        <button id="btnDemoGuide" class="btn small">시연 가이드</button>
+        <button id="btnDemoReset" class="btn small danger">시연 기록 지우기</button>
+      </div>
+      <div class="demo-row demo-heading">
+        <label class="chk"><input type="checkbox" id="chkFakeHeading"> 📱 방향 센서 흉내</label>
+        <input type="range" id="rngHeading" min="0" max="359" value="0" disabled aria-label="휴대폰이 향한 방향">
+        <span id="lblHeading" class="small muted">북 0°</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ② 지도 -->
+  <section id="screen-map" class="screen" aria-label="지도">
+    <div class="map-wrap">
+      <div id="map"></div>
+      <button id="btnLocate" class="btn small map-locate">📍 내 위치</button>
+    </div>
+    <p class="small muted center map-tip">마커를 누르면 국보 요약이 나와요. <span class="demo-only">시연 모드: 지도를 길게 누르면 그 곳으로 이동해요.</span></p>
+  </section>
+
+  <!-- ③ 촬영·판별 -->
+  <section id="screen-capture" class="screen" aria-label="촬영과 판별">
+    <div id="capStatus" class="card cap-status"></div>
+
+    <div id="capStart">
+      <div class="cap-actions">
+        <button id="btnCamera" class="btn primary big">📷 카메라로 촬영</button>
+        <label class="btn big file-btn">📁 사진 고르기
+          <input id="fileInput" type="file" accept="image/*" capture="environment">
+        </label>
+      </div>
+      <div id="samplePanel" class="card" hidden>
+        <h3>🎭 시연용 샘플 그림</h3>
+        <p class="small muted">그림을 누르면 가짜 판별기가 판별해요. 근처 후보 그림은 성공, 흐릿한 그림은 "다시 찍어요", 국보 아님·멀리 있는 국보는 실패하는 것을 비교해 보세요.</p>
+        <div id="sampleGrid" class="sample-grid"></div>
+      </div>
+      <div id="locPanel" class="card loc-list" hidden></div>
+    </div>
+
+    <div id="capCamera" hidden>
+      <div class="cam-box"><video id="camVideo" playsinline muted autoplay></video></div>
+      <div class="cam-bar">
+        <button id="btnCamCancel" class="btn">취소</button>
+        <button id="btnShutter" class="shutter" aria-label="촬영"></button>
+        <span class="cam-spacer"></span>
+      </div>
+    </div>
+
+    <div id="capResult" hidden>
+      <img id="resPhoto" class="res-photo" alt="찍은 사진">
+      <div id="resBody"></div>
+      <div id="resActions" class="res-actions">
+        <button id="btnRetake" class="btn">다시 찍기</button>
+        <button id="btnResBook" class="btn primary">도감 보기</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ④ 국보 도감 -->
+  <section id="screen-book" class="screen" aria-label="국보 도감">
+    <div class="card book-head">
+      <div class="book-count" id="bookCount"></div>
+      <div class="bar"><i id="bookBar"></i></div>
+      <div class="small muted" id="bookTitle"></div>
+      <p id="bookWarn" class="small warn-text" hidden>⚠ 이 브라우저에서는 기록을 저장할 수 없어요(시크릿 창 등). 창을 닫으면 도감이 사라져요.</p>
+    </div>
+    <div id="bookFilters" class="chips">
+      <button class="chip on" data-status="all">전체</button>
+      <button class="chip" data-status="got">수집</button>
+      <button class="chip" data-status="no">미수집</button>
+      <span class="chip-sep"></span>
+      <button class="chip on" data-region="all">전지역</button>
+      <button class="chip" data-region="gyeongju">경주</button>
+      <button class="chip" data-region="ulsan">울산</button>
+    </div>
+    <div id="bookGrid" class="tgrid"></div>
+  </section>
+
+  <!-- ⑤ 미션·추천 -->
+  <section id="screen-mission" class="screen" aria-label="미션과 추천">
+    <h2 class="sec-h">🐴 팔도 마패첩</h2>
+    <div id="mapaeBook" class="mapae-book"></div>
+    <div id="gateList"></div>
+
+    <h2 class="sec-h">🧭 다음 탐방지 추천</h2>
+    <div id="recoList" class="reco-list"></div>
+
+    <h2 class="sec-h">🏅 미션</h2>
+    <div id="missionList" class="mission-list"></div>
+
+    <h2 class="sec-h">🎖 칭호 단계</h2>
+    <ol id="titleSteps" class="title-steps"></ol>
+  </section>
+</main>
+
+<nav class="tabbar" aria-label="화면 전환">
+  <button data-tab="detector" class="on" aria-current="page"><span class="ti">🧭</span><span>탐지기</span></button>
+  <button data-tab="map"><span class="ti">🗺</span><span>지도</span></button>
+  <button data-tab="capture" class="center"><span class="ti-big">📷</span><span>촬영</span></button>
+  <button data-tab="book"><span class="ti">📖</span><span>도감</span></button>
+  <button data-tab="mission"><span class="ti">🏅</span><span>미션</span></button>
+</nav>
+
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<div id="stampLayer" class="stamp-layer" hidden></div>
+<div id="mapaeLayer" class="mapae-layer" hidden></div>
+
+<!-- 모든 스크립트는 순서대로 읽습니다(프레임워크·빌드 도구 없음) -->
+<script src="js/config.js"></script>
+<script src="js/geo.js"></script>
+<script src="js/art.js"></script>
+<script src="js/data.js"></script>
+<script src="js/collection.js"></script>
+<script src="js/missions.js"></script>
+<script src="js/regions.js"></script>
+<script src="js/recommend.js"></script>
+<script src="js/classifier.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/detector.js"></script>
+<script src="js/demo.js"></script>
+<script src="js/map.js"></script>
+<script src="js/capture.js"></script>
+<script src="js/book.js"></script>
+<script src="js/board.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

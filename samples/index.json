@@ -1,0 +1,134 @@
+[
+  {
+    "file": "kr-nt-0020.svg",
+    "label": "경주 불국사 다보탑",
+    "truth": "kr-nt-0020",
+    "quality": "good"
+  },
+  {
+    "file": "kr-nt-0021.svg",
+    "label": "경주 불국사 삼층석탑",
+    "truth": "kr-nt-0021",
+    "quality": "good"
+  },
+  {
+    "file": "kr-nt-0022.svg",
+    "label": "경주 불국사 연화교 및 칠보교",
+    "truth": "kr-nt-0022",
+    "quality": "good"
+  },
+  {
+    "file": "kr-nt-0023.svg",
+    "label": "경주 불국사 청운교 및 백운교",
+    "truth": "kr-nt-0023",
+    "quality": "good"
+  },
+  {
+    "file": "kr-nt-0025.svg",
+    "label": "경주 태종무열왕릉비",
+    "truth": "kr-nt-0025",
+    "quality": "good"
+  },
+  {
+    "file": "kr-nt-0030.svg",
+    "label": "경주 분황사 모전석탑",
+    "truth": "kr-nt-0030",
+    "quality": "good"
+  },
+  {
+    "file": "kr-nt-0031.svg",
+    "label": "경주 첨성대",
+    "truth": "kr-nt-0031",
+    "quality": "good"
+  },
+  {
+    "file": "kr-nt-0037.svg",
+    "label": "경주 황복사지 삼층석탑",
+    "truth": "kr-nt-0037",
+    "quality": "good"
+  },
+  {
+    "file": "kr-nt-0038.svg",
+    "label": "경주 고선사지 삼층석탑",
+    "truth": "kr-nt-0038",
+    "quality": "good"
+  },
+  {
+    "file": "kr-nt-0039.svg",
+    "label": "경주 나원리 오층석탑",
+    "truth": "kr-nt-0039",
+    "quality": "good"
+  },
+  {
+    "file": "kr-nt-0040.svg",
+    "label": "경주 정혜사지 십삼층석탑",
+    "truth": "kr-nt-0040",
+    "quality": "good"
+  },
+  {
+    "file": "kr-nt-0112.svg",
+    "label": "경주 감은사지 동·서 삼층석탑",
+    "truth": "kr-nt-0112",
+    "quality": "good"
+  },
+  {
+    "file": "kr-nt-0199.svg",
+    "label": "경주 단석산 신선사 마애불상군",
+    "truth": "kr-nt-0199",
+    "quality": "good"
+  },
+  {
+    "file": "kr-nt-0236.svg",
+    "label": "경주 장항리 서 오층석탑",
+    "truth": "kr-nt-0236",
+    "quality": "good"
+  },
+  {
+    "file": "kr-nt-0312.svg",
+    "label": "경주 남산 칠불암 마애불상군",
+    "truth": "kr-nt-0312",
+    "quality": "good"
+  },
+  {
+    "file": "kr-nt-0147.svg",
+    "label": "울주 천전리 명문과 암각화",
+    "truth": "kr-nt-0147",
+    "quality": "good"
+  },
+  {
+    "file": "kr-nt-0285.svg",
+    "label": "울주 대곡리 반구대 암각화",
+    "truth": "kr-nt-0285",
+    "quality": "good"
+  },
+  {
+    "file": "kr-nt-0285-blur.svg",
+    "label": "울주 대곡리 반구대 암각화 (멀리·흐릿)",
+    "truth": "kr-nt-0285",
+    "quality": "blur"
+  },
+  {
+    "file": "kr-nt-0020-blur.svg",
+    "label": "경주 불국사 다보탑 (멀리·흐릿)",
+    "truth": "kr-nt-0020",
+    "quality": "blur"
+  },
+  {
+    "file": "none-building.svg",
+    "label": "평범한 건물 (국보 아님)",
+    "truth": null,
+    "quality": "good"
+  },
+  {
+    "file": "none-field.svg",
+    "label": "들판 풍경 (국보 아님)",
+    "truth": null,
+    "quality": "good"
+  },
+  {
+    "file": "none-street.svg",
+    "label": "거리 사진 (국보 아님)",
+    "truth": null,
+    "quality": "good"
+  }
+]

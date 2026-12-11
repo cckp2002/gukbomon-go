@@ -1,0 +1,287 @@
+[
+  {
+    "id": "q-ulsan-01",
+    "region": "ulsan",
+    "treasureId": "kr-nt-0285",
+    "question": "반구대 암각화에서 작살 맞은 모습 등으로 새겨진 바다 동물은?",
+    "choices": [
+      "고래",
+      "거북",
+      "문어",
+      "오징어"
+    ],
+    "answer": 0,
+    "explanation": "반구대 암각화에는 작살 맞은 고래, 새끼를 밴 고래 등이 새겨져 있어요.",
+    "verified": true
+  },
+  {
+    "id": "q-ulsan-02",
+    "region": "ulsan",
+    "treasureId": "kr-nt-0285",
+    "question": "반구대 암각화에 새겨진 그림은 모두 몇 점쯤 될까요?",
+    "choices": [
+      "20여 점",
+      "200여 점",
+      "2,000여 점",
+      "20,000여 점"
+    ],
+    "answer": 1,
+    "explanation": "육지동물, 바다동물, 사냥 장면 등 모두 200여 점이 새겨져 있어요.",
+    "verified": true
+  },
+  {
+    "id": "q-ulsan-03",
+    "region": "ulsan",
+    "treasureId": "kr-nt-0285",
+    "question": "반구대 암각화를 새긴 마음으로 알려진 것은?",
+    "choices": [
+      "사냥이 잘되고 사냥감이 풍성해지기를 바라는 마음",
+      "왕의 무덤을 알리려는 마음",
+      "외적의 침입을 막으려는 마음",
+      "농사가 풍년 들기를 바라는 마음"
+    ],
+    "answer": 0,
+    "explanation": "선사인들이 사냥활동이 잘 이루어지고 사냥감이 풍성해지기를 바라며 새긴 것으로 보아요.",
+    "verified": true
+  },
+  {
+    "id": "q-ulsan-04",
+    "region": "ulsan",
+    "treasureId": "kr-nt-0285",
+    "question": "반구대 암각화는 어느 시대에 만들어진 것으로 추정될까요?",
+    "choices": [
+      "신석기 말~청동기시대",
+      "삼국시대 말",
+      "고려시대",
+      "조선시대"
+    ],
+    "answer": 0,
+    "explanation": "조각 기법으로 보아 신석기 말에서 청동기시대에 제작된 것으로 추정해요.",
+    "verified": true
+  },
+  {
+    "id": "q-ulsan-05",
+    "region": "ulsan",
+    "treasureId": "kr-nt-0147",
+    "question": "천전리 명문과 암각화의 글은 어떤 내용일까요?",
+    "choices": [
+      "왕과 왕비가 이곳에 다녀간 것을 기념하는 내용",
+      "농사 짓는 방법",
+      "전쟁에서 이긴 기록",
+      "불교 경전의 한 구절"
+    ],
+    "answer": 0,
+    "explanation": "800자가 넘는 글은 왕과 왕비가 이곳에 다녀간 것을 기념하는 내용으로, 법흥왕대에 새긴 것으로 추정해요.",
+    "verified": true
+  },
+  {
+    "id": "q-ulsan-06",
+    "region": "ulsan",
+    "treasureId": "kr-nt-0147",
+    "question": "천전리 아랫단의 그림 가운데 신라인의 해상활동을 보여 주는 것은?",
+    "choices": [
+      "배 그림",
+      "사슴 그림",
+      "원 그림",
+      "탈 쓴 사람 그림"
+    ],
+    "answer": 0,
+    "explanation": "아랫단의 배 그림은 당시 신라인의 해상활동을 보여 주는 중요한 자료예요.",
+    "verified": true
+  },
+  {
+    "id": "q-ulsan-07",
+    "region": "ulsan",
+    "treasureId": "kr-nt-0147",
+    "question": "천전리 암각화의 윗단 그림은 어느 시대에 만든 것으로 보일까요?",
+    "choices": [
+      "청동기시대",
+      "고려시대",
+      "조선시대",
+      "통일신라시대"
+    ],
+    "answer": 0,
+    "explanation": "윗단의 기하학적 무늬와 동물 그림은 청동기시대에 제작된 것으로 보여요.",
+    "verified": true
+  },
+  {
+    "id": "q-ulsan-08",
+    "region": "ulsan",
+    "treasureId": "kr-nt-0147",
+    "question": "천전리 명문과 암각화가 있는 곳 옆으로 흐르는 하천은?",
+    "choices": [
+      "대곡천",
+      "한강",
+      "낙동강",
+      "금강"
+    ],
+    "answer": 0,
+    "explanation": "태화강 물줄기인 대곡천 중류의 기슭에 있어요.",
+    "verified": true
+  },
+  {
+    "id": "q-ulsan-09",
+    "region": "ulsan",
+    "treasureId": "kr-nt-0147",
+    "question": "천전리의 글은 어느 왕 때 새긴 것으로 추정될까요?",
+    "choices": [
+      "법흥왕",
+      "문무왕",
+      "선덕여왕",
+      "경덕왕"
+    ],
+    "answer": 0,
+    "explanation": "법흥왕대에 두 차례에 걸쳐 새겨진 것으로 추정되고, 6세기경 신라 사회 연구에 귀중한 자료예요.",
+    "verified": true
+  },
+  {
+    "id": "q-gyeongju-01",
+    "region": "gyeongju",
+    "treasureId": "kr-nt-0020",
+    "question": "불국사 다보탑은 대웅전 앞뜰의 어느 쪽에 서 있을까요?",
+    "choices": [
+      "동쪽",
+      "서쪽",
+      "남쪽",
+      "북쪽"
+    ],
+    "answer": 0,
+    "explanation": "동쪽이 다보탑, 서쪽이 석가탑(삼층석탑)이에요.",
+    "verified": true
+  },
+  {
+    "id": "q-gyeongju-02",
+    "region": "gyeongju",
+    "treasureId": "kr-nt-0020",
+    "question": "다보탑에 어울리게 쓰인 모양으로 짝지어진 것은?",
+    "choices": [
+      "사각·팔각·원",
+      "삼각·오각·육각",
+      "별·하트·타원",
+      "원뿔·마름모·삼각"
+    ],
+    "answer": 0,
+    "explanation": "4각, 8각, 원을 한 탑 안에 짜임새 있게 구성했어요.",
+    "verified": true
+  },
+  {
+    "id": "q-gyeongju-03",
+    "region": "gyeongju",
+    "treasureId": "kr-nt-0021",
+    "question": "불국사 삼층석탑(석가탑)은 모두 몇 층일까요?",
+    "choices": [
+      "3층",
+      "5층",
+      "7층",
+      "13층"
+    ],
+    "answer": 0,
+    "explanation": "2단 기단 위에 3층 탑신을 세운 석탑이에요.",
+    "verified": true
+  },
+  {
+    "id": "q-gyeongju-04",
+    "region": "gyeongju",
+    "treasureId": "kr-nt-0021",
+    "question": "1966년 석가탑 안에서 나온, 세계에서 가장 오래된 목판 인쇄물로 알려진 것은?",
+    "choices": [
+      "무구정광대다라니경",
+      "훈민정음",
+      "직지심체요절",
+      "삼국유사"
+    ],
+    "answer": 0,
+    "explanation": "탑 속에서 발견된 『무구정광대다라니경』은 세계에서 가장 오래된 목판 인쇄물이에요.",
+    "verified": true
+  },
+  {
+    "id": "q-gyeongju-05",
+    "region": "gyeongju",
+    "treasureId": "kr-nt-0031",
+    "question": "첨성대는 무엇을 하던 곳일까요?",
+    "choices": [
+      "하늘의 별을 관측하던 천문대",
+      "왕이 제사 지내던 제단",
+      "곡식을 보관하던 창고",
+      "적을 감시하던 봉수대"
+    ],
+    "answer": 0,
+    "explanation": "신라 시대에 천체의 움직임을 관찰하던 천문 관측대예요.",
+    "verified": true
+  },
+  {
+    "id": "q-gyeongju-06",
+    "region": "gyeongju",
+    "treasureId": "kr-nt-0112",
+    "question": "감은사를 세우기 시작한 문무왕이 부처의 힘으로 막고자 한 것은?",
+    "choices": [
+      "왜구의 침입",
+      "홍수",
+      "거란의 침입",
+      "가뭄"
+    ],
+    "answer": 0,
+    "explanation": "동해로 쳐들어오던 왜구를 부처의 힘으로 막으려는 뜻이 담겨 있어요.",
+    "verified": true
+  },
+  {
+    "id": "q-gyeongju-07",
+    "region": "gyeongju",
+    "treasureId": "kr-nt-0112",
+    "question": "감은사지 동·서 삼층석탑은 어떤 모습으로 서 있을까요?",
+    "choices": [
+      "같은 규모와 양식의 탑 두 기가 나란히 선 쌍탑",
+      "탑 한 기와 석등 한 기",
+      "탑 세 기가 삼각형으로 배치",
+      "크기가 서로 다른 탑 두 기"
+    ],
+    "answer": 0,
+    "explanation": "서로 같은 규모와 양식으로 나란히 서 있는 쌍탑이에요.",
+    "verified": true
+  },
+  {
+    "id": "q-gyeongju-08",
+    "region": "gyeongju",
+    "treasureId": "kr-nt-0087",
+    "question": "금관총 금관의 이마 쪽에 세워진 장식의 글자 모양은?",
+    "choices": [
+      "出(출)자",
+      "山(산)자",
+      "王(왕)자",
+      "木(목)자"
+    ],
+    "answer": 0,
+    "explanation": "원형 머리띠 앞쪽에 3단의 '出'자 모양 장식 3개를 세웠어요. (천마총 금관은 山자 모양이에요.)",
+    "verified": true
+  },
+  {
+    "id": "q-gyeongju-09",
+    "region": "gyeongju",
+    "treasureId": "kr-nt-0029",
+    "question": "성덕대왕신종의 다른 이름은?",
+    "choices": [
+      "에밀레종",
+      "보신각종",
+      "평화의 종",
+      "자명종"
+    ],
+    "answer": 0,
+    "explanation": "아기를 시주해 넣었다는 설화 때문에 에밀레종이라고도 불러요.",
+    "verified": true
+  },
+  {
+    "id": "q-gyeongju-10",
+    "region": "gyeongju",
+    "treasureId": "kr-nt-0029",
+    "question": "성덕대왕신종 맨 위의 '음통'은 무슨 구실을 할까요?",
+    "choices": [
+      "소리의 울림을 도와준다",
+      "종을 높이 매단다",
+      "빗물을 막아 준다",
+      "종을 치는 곳이다"
+    ],
+    "answer": 0,
+    "explanation": "음통은 소리의 울림을 도와주는 구조로, 우리나라 동종에서만 볼 수 있어요.",
+    "verified": true
+  }
+]
